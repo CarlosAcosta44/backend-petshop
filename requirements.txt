@@ -1,0 +1,8 @@
+django>=5.0,<6.1
+djangorestframework>=3.14,<3.18
+psycopg2-binary>=2.9,<3.0
+django-cors-headers>=4.3,<5.0
+djangorestframework-simplejwt>=5.3,<6.0
+pillow>=10.0,<13.0
+django-filter>=23.0,<26.0
+python-dotenv>=1.0,<1.3
