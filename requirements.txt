@@ -1,6 +1,6 @@
 django>=5.0,<6.1
 djangorestframework>=3.14,<3.18
-psycopg2-binary>=2.9,<3.0
+# psycopg2-binary>=2.9,<3.0  # Descomentar solo si usas PostgreSQL
 django-cors-headers>=4.3,<5.0
 djangorestframework-simplejwt>=5.3,<6.0
 pillow>=10.0,<13.0
