@@ -1,10 +1,10 @@
-# 🐾 PetShop Inventory — Backend (Django REST Framework)
+# PetShop Inventory — Backend (Django REST Framework)
 
 API REST construida con **Django 5** y **Django REST Framework** para gestionar el inventario completo de una tienda de mascotas. Implementa autenticación mediante **JWT**, gestión de roles y un modelo de datos profesional.
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Tecnologías Utilizadas](#tecnologías-utilizadas)
 - [Arquitectura del Proyecto](#arquitectura-del-proyecto)
@@ -18,7 +18,7 @@ API REST construida con **Django 5** y **Django REST Framework** para gestionar 
 
 ---
 
-## 🛠 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 | Tecnología | Versión | Propósito |
 |---|---|---|
@@ -35,7 +35,7 @@ API REST construida con **Django 5** y **Django REST Framework** para gestionar 
 
 ---
 
-## 🏗 Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 ```
 backend-petshop/
@@ -65,7 +65,7 @@ backend-petshop/
 
 ---
 
-## ✅ Requisitos Previos
+## Requisitos Previos
 
 Antes de instalar, asegúrate de tener:
 
@@ -77,7 +77,7 @@ Antes de instalar, asegúrate de tener:
 
 ---
 
-## 🗄 Base de Datos
+## Base de Datos
 
 ### SQLite (Por defecto — Recomendado para desarrollo local)
 
@@ -125,7 +125,7 @@ Luego reinstala: `pip install -r requirements.txt`
 
 ---
 
-## ⚙️ Instalación y Configuración
+## Instalación y Configuración
 
 ### 1. Clonar el repositorio
 
@@ -150,7 +150,7 @@ venv\Scripts\activate.bat
 source venv/bin/activate
 ```
 
-> ⚠️ Sabrás que el entorno está activo cuando veas `(venv)` al inicio de la línea en la terminal.
+> Sabrás que el entorno está activo cuando veas `(venv)` al inicio de la línea en la terminal.
 
 ### 3. Instalar las dependencias
 
@@ -201,7 +201,7 @@ Sigue las instrucciones para definir:
 
 ---
 
-## 🚀 Ejecutar el Servidor
+## Ejecutar el Servidor
 
 ```bash
 python manage.py runserver
@@ -213,7 +213,7 @@ El panel de administración de Django estará en: **http://localhost:8000/admin*
 
 ---
 
-## 🔗 Endpoints Disponibles
+## Endpoints Disponibles
 
 | Módulo | URL Base | Descripción |
 |---|---|---|
@@ -238,7 +238,7 @@ El panel de administración de Django estará en: **http://localhost:8000/admin*
 
 ---
 
-## 🌿 Flujo de Git Flow
+## Flujo de Git Flow
 
 Este proyecto sigue la metodología **Git Flow** con commits semánticos.
 
